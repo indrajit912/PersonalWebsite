@@ -171,5 +171,38 @@
         "order": 2
       }
     ]
+  },
+  {
+    "id": "d9909ddf7cfc4a3e",
+    "title": "Intersections of Spin Model Subfactors and Random Walks",
+    "subtitle": null,
+    "abstract": "We study intersections of spin model subfactors of the hyperfinite $\\mathrm{II}_1$ factor associated with the canonical one-parameter family of complex Hadamard matrices of order four. Bakshi and Guin established factoriality of these intersections when the difference of the defining parameters is a rational multiple of $\\pi$. We settle the remaining case by analysing the finite-dimensional approximations of the intersection and exploiting the asymptotic behaviour of an associated reflected lazy random walk on the nonnegative integers. Consequently, the intersection is always a factor, and its Jones index in the ambient factor is finite if and only if the difference of the defining parameters is a rational multiple of $\\pi$.",
+    "year": 2026,
+    "display_order": 8,
+    "publication_date": "Dec 2026",
+    "journal_conference": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "arxiv_id": "2612.03888",
+    "researchgate_url": null,
+    "authors": [
+      {
+        "name": "K. C. Bakshi",
+        "is_me": false,
+        "order": 3
+      },
+      {
+        "name": "I. Ghosh",
+        "is_me": true,
+        "order": 1
+      },
+      {
+        "name": "S. Kumar",
+        "is_me": false,
+        "order": 2
+      }
+    ]
   }
 ]
