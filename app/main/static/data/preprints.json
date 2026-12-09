@@ -204,5 +204,28 @@
         "order": 2
       }
     ]
+  },
+  {
+    "id": "e54803fb85454991",
+    "title": "Jordan Reconstruction from Lattices of Affiliated Subspaces",
+    "subtitle": null,
+    "abstract": "How much of a von Neumann algebra can be recovered from the ranges of\nits operators? For a complex von Neumann algebra \\(\\mathscr{M}\\), let\n\\(\\operatorname{Aff}_s(\\mathscr{M})\\) denote the lattice of its operator\nranges, ordered by inclusion, with vector sum as join and intersection\nas meet. We prove that two such lattices are isomorphic precisely when\nthe underlying algebras are normally Jordan \\(*\\)-isomorphic. This conclusion is optimal: we exhibit examples of non-isomorphic\nvon Neumann algebras of type~\\(\\mathrm{III}_\\lambda\\),\n\\(0<\\lambda<1\\), whose affiliated-subspace lattices are isomorphic.\n\nFor algebras without finite type~\\(\\mathrm{I}\\) direct summands, we\nclassify the individual lattice isomorphisms: each is induced by a\nunique real algebra isomorphism. The key observation is that the\nlattice intrinsically detects algebraic complementarity of closed\noperator ranges, allowing us to recover the bounded algebra from its\nmeasurable-operator coordinatization. This also yields an exact\ncriterion for extending projection-lattice isomorphisms to the full\nrange lattice. For type~\\(\\mathrm{II}_1\\) factors, we obtain a unique\ntrace-normalized form for the inducing map.\n\nWe characterize the realizable complete lattices and the realizable\nlattices of finite height as precisely the finite products of\nsubspace lattices of finite-dimensional complex vector spaces. For\ndistributive lattices, we obtain a recognition criterion in terms of\nincreasing sequences in a complete Boolean algebra. In the general\ncase, we provide an analytic realizability criterion based on scalar\ndomination in the positive cone.",
+    "year": 2026,
+    "display_order": 9,
+    "publication_date": "Dec 2026",
+    "journal_conference": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "arxiv_id": "2612.12485",
+    "researchgate_url": null,
+    "authors": [
+      {
+        "name": "I. Ghosh",
+        "is_me": true,
+        "order": 1
+      }
+    ]
   }
 ]
